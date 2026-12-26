@@ -6,13 +6,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2010.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kshisen\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2024-12-18 19:17+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -107,7 +108,7 @@ msgid ""
 "Congratulations!\n"
 "You made it into the hall of fame."
 msgstr ""
-"Apsveicam! \n"
+"Apsveicam!\n"
 "Tu iekļuvi labāko rezultātu sarakstā."
 
 #: src/app.cpp:268
@@ -155,7 +156,7 @@ msgstr "Šo gājienu veikt nevari"
 #, kde-format
 msgctxt "@title:tab"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/board.cpp:69
 #, kde-format
@@ -165,7 +166,7 @@ msgid ""
 "Please install the KMahjongg library."
 msgstr ""
 "Kļūda, ielādējot noklusējuma kauliņu komplektu.\n"
-"Ieinstalējiet „KMahjongg“ bibliotēku."
+"Instalējiet „KMahjongg“ bibliotēku."
 
 #: src/board.cpp:70 src/board.cpp:79 src/board.cpp:85 src/board.cpp:102
 #: src/board.cpp:111 src/board.cpp:117
@@ -251,14 +252,14 @@ msgid ""
 "Game Over\n"
 "Click to start a new game."
 msgstr ""
-"Spēles galā\n"
+"Spēle galā\n"
 "Noklikšķini, lai sāktu jaunu spēli."
 
 #. i18n: ectx: label, entry (TileSet), group (General)
 #: src/kshisen.kcfg:9
 #, kde-format
 msgid "The tile set to use."
-msgstr "Izmantojamie kauliņi."
+msgstr "Izmantojamais kauliņu komplekts."
 
 #. i18n: ectx: label, entry (Background), group (General)
 #: src/kshisen.kcfg:12
@@ -353,8 +354,8 @@ msgid ""
 "<b>Gravity</b><p>Checking this makes the game even harder: If a tile is "
 "removed, all tiles lying above it will fall down one step.</p>"
 msgstr ""
-"<b>Gravitācija</b><p>Ieslēdziet šo iespēju, lai spēli padarītu sarežģītāku — "
-"ja noņem kauliņu, visi virs tā esošie kauliņi nokritīs pa soli zemāk.</p>"
+"<b>Gravitācija</b><p>Ieslēdz šo iespēju, lai spēli padarītu sarežģītāku — ja "
+"noņem kauliņu, visi virs tā esošie kauliņi nokritīs pa soli zemāk.</p>"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_Solvable)
 #: src/settings.ui:33
@@ -364,16 +365,16 @@ msgid ""
 "with games that are possible to solve.</p><p>Note: Even in solvable games "
 "you can fail to complete if you remove the tiles in the wrong order.</p>"
 msgstr ""
-"<b>Atļaut neizspēlējamas spēles</b><p>Ja ieslēgts, tad pastāv iespēja uzsākt "
-"spēli, kuru nemaz nav iespējams izspēlēt līdz galam.</p> <p>Piezīme: pat "
-"tad, ja šī opcija nav ieslēgta, tev, noņemot kauliņus nepareiza secībā, var "
-"neizdoties spēli izspēlēt līdz galam.</p>"
+"<b>Veidot tikai atrisināmas spēles</b><p>Ja ieslēgts, tiks piedāvātas tikai "
+"tādas spēles, kuras ir iespējams atrisināt.</p><p>Piezīme: arī atrisināmā "
+"spēlē, noņemot kauliņus nepareizā secībā, tev var neizdoties spēli pabeigt.</"
+"p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_Solvable)
 #: src/settings.ui:36
 #, kde-format
 msgid "Create solvable games only"
-msgstr "Veidot tikai neizspēlējamas spēles"
+msgstr "Veidot tikai atrisināmas spēles"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ShowUnsolvableMessage)
 #: src/settings.ui:43
@@ -434,14 +435,14 @@ msgid ""
 "choose your preferred move.</p>"
 msgstr ""
 "<b>Kauliņi var slīdēt, bet spēlētājs var savienot tikai divās līnijās triju "
-"vietā</b><p>Šī opcija maina noteikumus tik tālu, ka šo gandrīz pārvēršas par "
+"vietā</b><p>Šī opcija maina noteikumus tik tālu, ka tā gandrīz pārvēršas par "
 "citu spēli. Ja ieslēgts, spēlētājs var noņemt kauliņus tikai tad, ja tie ir "
-"savienoti līnijā, kas sastāv tikai no diviem nevis trim segmentiem. Tomēr ir "
-"ļauts pārvietot kauliņus pa laukumu, ja rindā vai kolonnā, kurā tie atrodas, "
-"ir kāda brīva vieta. Lai izdarītu slīdošo kustību, jānoklikšķina uz kauliņa, "
-"kas satur kolonnu vai rindu, kas var slīdēt, un tad uz atbilstošā kauliņa. "
-"Ja ir iespējamas divas slīdošās kustības, tev būs jānoklikšķina uz vienas no "
-"divām savienojošām līnijām, lai izvēlētos iecerēto kustību.</p>"
+"savienoti līnijā, kas sastāv tikai no diviem, nevis trim segmentiem. Tomēr "
+"ir atļauts pārvietot kauliņus pa laukumu, ja rindā vai kolonnā, kurā tie "
+"atrodas, ir kāda brīva vieta. Lai izdarītu slīdošo kustību, jānoklikšķina uz "
+"kauliņa, kas satur kolonnu vai rindu, kas var slīdēt, un tad uz atbilstošā "
+"kauliņa. Ja ir iespējamas divas slīdošās kustības, tev būs jānoklikšķina uz "
+"vienas no divām savienojošām līnijām, lai izvēlētos iecerēto kustību.</p>"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_TilesCanSlide)
 #: src/settings.ui:66
@@ -516,7 +517,7 @@ msgid ""
 "</p>"
 msgstr ""
 "<b>Spēles lielums</b><p>Slīdnis nosaka uz laukuma esošo kauliņu skaitu. Jo "
-"vairāk kauliņu, jo spēle kļūst sarežģītāka.</p>"
+"vairāk kauliņu, jo sarežģītāka (un garāka) būs spēle.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, size_groupBox)
 #: src/settings.ui:206
