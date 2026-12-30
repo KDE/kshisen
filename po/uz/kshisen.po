@@ -248,13 +248,13 @@ msgstr ""
 #: src/kshisen.kcfg:9
 #, kde-format
 msgid "The tile set to use."
-msgstr "İşlatiladigan toşlar töplami."
+msgstr "Işlatiladigan toşlar töplami."
 
 #. i18n: ectx: label, entry (Background), group (General)
 #: src/kshisen.kcfg:12
 #, kde-format
 msgid "The background to use."
-msgstr "İşlatiladigan fon."
+msgstr "Işlatiladigan fon."
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: src/kshisenui.rc:13
@@ -270,7 +270,7 @@ msgstr "Shisen-Sho"
 #: src/main.cpp:54
 #, kde-format
 msgid "A game similar to Mahjongg"
-msgstr "Mahjongg’ga öxşaş öyin"
+msgstr "Mahjonggga öxşaş öyin"
 
 #: src/main.cpp:56
 #, kde-format
@@ -424,7 +424,7 @@ msgid ""
 "choose your preferred move.</p>"
 msgstr ""
 "<b>Toşlar surilişi mumkin, ammo ularni 3 ta örniga faqat 2 ta çiziq bilan "
-"boğlaş mumkin</b><p>Uşbu parametr qoidalarni şundalik özgartiradiki, u "
+"boğlaş mumkin</b><p>Uşbu parametr qoidalarni şunçalik özgartiradiki, u "
 "deyarli butunlay boşqa öyinga aylanadi. U faol bölganda, toşlarni odatiy "
 "üçta örniga faqat ikkita qismdan iborat çiziq bilan boğlaş mumkin "
 "bölgandagina olib taşlaşingiz mumkin. Biroq, agar toşlar joylaşgan qator "
