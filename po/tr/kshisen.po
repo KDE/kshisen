@@ -18,7 +18,7 @@ msgstr ""
 "Project-Id-Version: kdegames-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:50+0000\n"
-"PO-Revision-Date: 2026-10-12 11:32+0300\n"
+"PO-Revision-Date: 2026-12-29 23:26+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -26,12 +26,12 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.0\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Serdar SOYTETİR, Ömer Fadıl Usta, Serdar Dalgıç, Emir SARI"
+msgstr "Serdar SOYTETİR, Ömer Fadıl USTA, Serdar DALGIÇ, Emir SARI"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
@@ -164,13 +164,13 @@ msgid "General"
 msgstr "Genel"
 
 #: src/board.cpp:69
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "%1 is a path to a tile set file"
 msgid ""
 "An error occurred when loading the default tile set.\n"
 "Please install the KMahjongg library."
 msgstr ""
-"Öntanımlı karo kümesi yüklenirken bir hata oluştu.\n"
+"Varsayılan karo kümesi yüklenirken bir hata oluştu.\n"
 "Lütfen K Mahjongg kitaplığını kurun."
 
 #: src/board.cpp:70 src/board.cpp:79 src/board.cpp:85 src/board.cpp:102
@@ -181,13 +181,13 @@ msgid "Error Loading Tiles"
 msgstr "Karolar Yüklenirken Hata"
 
 #: src/board.cpp:78
-#, kde-format
+#, fuzzy, kde-format
 msgctxt "%1 is a path to a tile set file"
 msgid ""
 "An error occurred when loading the tile set %1. The default tile set has "
 "been loaded."
 msgstr ""
-"%1 karo kümesi yüklenirken bir hata oluştu. Öntanımlı karo kümesi yüklendi."
+"%1 karo kümesi yüklenirken bir hata oluştu. Varsayılan karo kümesi yüklendi."
 
 #: src/board.cpp:84
 #, kde-format
@@ -197,7 +197,7 @@ msgid ""
 "also not be loaded.\n"
 "Please install the KMahjongg library."
 msgstr ""
-"%1 karo kümesi yüklenirken bir hata oluştu. Öntanımlı karo seti de "
+"%1 karo kümesi yüklenirken bir hata oluştu. Varsayılan karo kümesi de "
 "yüklenemedi.\n"
 "Lütfen K Mahjongg kitaplığını kurun."
 
@@ -400,7 +400,7 @@ msgstr "Tahta artık çözülemiyorsa bir ileti göster"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ChineseStyle)
 #: src/settings.ui:53
-#, kde-format
+#, fuzzy, kde-format
 msgid ""
 "<b>Use Chinese style: any flower match any flower, any season match any "
 "season</b><p>Use the traditional rules for matching the tiles. Previous "
@@ -409,7 +409,7 @@ msgid ""
 "checked.</p>"
 msgstr ""
 "<b>Çin Biçemi Kullan: herhangi bir çiçek herhangi bir çiçeğe, herhangi bir "
-"sezon herhangi bir sezona</b><p> Karoları eşleştirmek için geleneksel "
+"mevsim herhangi bir mevsime</b><p> Karoları eşleştirmek için geleneksel "
 "kuralları kullan. Oyunun önceki sürümü, yalnızca tam eşleşen karolara izin "
 "veriyordu, bu da Mah–jongg kurallarına aykırıydı. Bu seçeneğin seçili "
 "tutulması önerilir.</p>"
@@ -420,8 +420,7 @@ msgstr ""
 msgid ""
 "Use Chinese style: any flower match any flower, any season match any season"
 msgstr ""
-"Çin stilini kullan: Herhangi bir çiçek herhangi bir çiçeğe, herhangi bir "
-"sezon herhangi bir sezona"
+"Çin biçemini kullan: Her çiçek her çiçekle, her mevsim her mevsimle eşleşir"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_TilesCanSlide)
 #: src/settings.ui:63
@@ -438,7 +437,7 @@ msgid ""
 "sliding moves, you will have to click on one of the two connecting lines to "
 "choose your preferred move.</p>"
 msgstr ""
-"<b>Karolar kayabilir; ancak 3 yerine yalnızca 2 çizgiye bağlanabilirsiniz</"
+"<b>Karolar kayabilir; ancak 3 yerine yalnızca 2 çizgiyle bağlayabilirsiniz</"
 "b> <p>Bu seçenek oyunu neredeyse tamamı ile değiştirmektedir. Etkin "
 "olduğunda, karoları, geleneksel üçlü yerine yalnızca iki parçadan oluşan bir "
 "satırla birleştiklerinde kaldırabilirsiniz. Yine de, eğer bulundukları satır "
@@ -452,7 +451,8 @@ msgstr ""
 #: src/settings.ui:66
 #, kde-format
 msgid "Tiles can slide, but you can connect only in 2 lines instead of 3"
-msgstr "Karolar kayabilir; ancak 3 yerine 2 satırla bitişik olmalısınız"
+msgstr ""
+"Karolar kayabilir; ancak 3 yerine yalnızca 2 çizgiyle bağlayabilirsiniz"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, difficulty_groupBox)
 #: src/settings.ui:73
@@ -460,13 +460,13 @@ msgstr "Karolar kayabilir; ancak 3 yerine 2 satırla bitişik olmalısınız"
 msgid ""
 "<b>Board Difficulty</b><p>The slider controls the difficulty of the board "
 "from Easy to Hard.</p>"
-msgstr "<b>Oyun Zorluğu</b><p>Sürgü, oyunun zorluk derecesini denetler.</p>"
+msgstr "<b>Tahta Zorluğu</b><p>Sürgü, oyunun zorluk derecesini denetler.</p>"
 
 #. i18n: ectx: property (title), widget (QGroupBox, difficulty_groupBox)
 #: src/settings.ui:76
 #, kde-format
 msgid "Board Difficulty"
-msgstr "Oyun Zorluğu"
+msgstr "Tahta Zorluğu"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: src/settings.ui:103
